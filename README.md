@@ -18,8 +18,9 @@ Die neue Desktop-Verknüpfung prüft automatisch die stabilen [Original-Releases
 
 ## So funktioniert das Update
 
-Die Basisversionen 0.7.6, 0.7.7 und 0.8.0 sind mit angepasstem Menü vorbereitet. Für spätere Releases holt der Updater den Quellcode des Original-Tags von skuza-oss/vodka, wendet den TkOm-Patch an und kompiliert lokal. Das kann mehrere Minuten dauern und benötigt mehrere GB freien Speicher. Fehlen Git, Rust oder die Visual Studio C++ Build Tools, bietet das Setup die Einrichtung über WinGet an. Dafür können Administratorrechte nötig sein.
+Die Basisversionen 0.7.7, 0.8.0 und 0.8.1 sind mit angepasstem Menü vorbereitet. Für spätere Releases holt der Updater den Quellcode des Original-Tags von skuza-oss/vodka, wendet den TkOm-Patch an und kompiliert lokal. Der lila Balken zeigt die Arbeitsschritte und die verstrichene Zeit. Nach erfolgreicher Installation erscheint „Fertig“. Das Kompilieren kann mehrere Minuten dauern und benötigt mehrere GB freien Speicher. Fehlen Git, Rust oder die Visual Studio C++ Build Tools, bietet das Setup die Einrichtung über WinGet an. Dafür können Administratorrechte nötig sein.
 
 Bei einem Patch-Konflikt oder Buildfehler bleibt die bisherige Installation erhalten. Der Fehler steht im Benutzerordner unter %LOCALAPPDATA%\Vodka TkOm Edition\update.log. Änderungen an Vodkas Schnittstellen können eine neue Setup-EXE erforderlich machen. Die Versionsprüfung ersetzt keinen Spieltest.
 
 Die Setup-EXE enthält die Quellarchive und Lizenzhinweise. Spieldateien und persönliche Spielstände sind separat. Vor einem Wechsel auf eine ältere Version empfiehlt sich eine Sicherung der Spielstände.
+
