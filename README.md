@@ -1,35 +1,25 @@
 # Vodka TkOm Edition
 
-[Setup und Updater herunterladen](https://github.com/TkOm99/Vodka-TkOm-Edition/releases/latest/download/Vodka-TkOm-Edition-Setup-und-Updater.exe)
+[Setup und Updater für Windows herunterladen](https://github.com/TkOm99/Vodka-TkOm-Edition/releases/latest/download/Vodka-TkOm-Edition-Setup-und-Updater.exe)
 
-Die TkOm Edition basiert auf [Vodka](https://github.com/skuza-oss/vodka) und enthält das TkOm-Menü mit Kameraschalter. Das Spiel ist separat erforderlich. Das Setup enthält keine Spielstände.
+## Einmal einrichten
 
-## Installation
+1. Spiel schließen und die neue Setup-EXE öffnen.
+2. **Installieren** oder **Neu installieren** wählen. Den Ordner mit der unterstützten Spieldatei auswählen.
+3. Über **Vodka TkOm Edition** auf dem Desktop starten. Die Auflösung wählst du bei jedem Start.
 
-1. Vodka schließen und **Vodka-TkOm-Edition-Setup-und-Updater.exe** öffnen.
-2. **Vodka TkOm Edition installieren** wählen und den Ordner mit der unterstützten Spieldatei auswählen.
-3. Über die Desktop-Verknüpfung starten. Zur Wahl stehen 1080p, 1440p und 2160p.
+Die neue Desktop-Verknüpfung prüft automatisch die stabilen [Original-Releases von Vodka](https://github.com/skuza-oss/vodka/releases). Auch bei einer vorhandenen älteren Installation ist für die Automatik einmal die neue EXE nötig. Der Start über eine alte CMD umgeht diese Prüfung.
 
-## Updates
+## Version wählen
 
-Für die neue Oberfläche einmal [Setup und Updater](https://github.com/TkOm99/Vodka-TkOm-Edition/releases/latest/download/Vodka-TkOm-Edition-Setup-und-Updater.exe) ab v0.7.7.7 herunterladen. F10 zeigt die installierten Versionen von TkOm und Vodka.
+**Links** stehen die drei letzten Setup-EXEs von TkOm99. „Setup öffnen“ lädt das ausgewählte Setup, prüft seine Signatur und öffnet es. Frühere Setups haben ihren damaligen Funktionsumfang.
 
-Beende das Spiel, öffne das Setup und wähle eine Seite. Jede Liste zeigt die letzten zwei stabilen Versionen. **Updates prüfen** aktualisiert die jeweilige Liste. Erst **Update installieren** ändert die Installation.
+**Rechts** stehen die drei letzten stabilen Vodka-Versionen. „Update installieren“ installiert die gewählte Version mit TkOm-Menü. Eine ältere Auswahl bleibt fest. Wähle die neueste Ausgabe und „Automatik aktivieren“, um wieder automatisch zu aktualisieren. Beide Listen lassen sich separat prüfen. F10 zeigt die installierte Vodka-Basis und die TkOm-Revision.
 
-- **Links · TkOm Edition** installiert die gewählte signierte [TkOm-Version](https://github.com/TkOm99/Vodka-TkOm-Edition/releases).
-- **Rechts · Original-Vodka** prüft die [Vodka-Versionen](https://github.com/skuza-oss/vodka/releases) und wählt aus den bekannten TkOm-Paketen automatisch die neueste Ausgabe mit genau dieser Basis. Ist noch kein passendes Paket verfügbar, bleibt die Installation unverändert. Wenn ein neues Paket erschienen ist, links die TkOm-Liste aktualisieren.
+## So funktioniert das Update
 
-Ein Wechsel auf eine ältere Version erfordert eine Bestätigung. Dabei bleiben Spielstände erhalten. Sichere sie vorher, falls eine ältere Version sie nicht lesen kann.
+Die Basisversionen 0.7.6, 0.7.7 und 0.8.0 sind mit angepasstem Menü vorbereitet. Für spätere Releases holt der Updater den Quellcode des Original-Tags von skuza-oss/vodka, wendet den TkOm-Patch an und kompiliert lokal. Das kann mehrere Minuten dauern und benötigt mehrere GB freien Speicher. Fehlen Git, Rust oder die Visual Studio C++ Build Tools, bietet das Setup die Einrichtung über WinGet an. Dafür können Administratorrechte nötig sein.
 
-## Dateien
+Bei einem Patch-Konflikt oder Buildfehler bleibt die bisherige Installation erhalten. Der Fehler steht im Benutzerordner unter %LOCALAPPDATA%\Vodka TkOm Edition\update.log. Änderungen an Vodkas Schnittstellen können eine neue Setup-EXE erforderlich machen. Die Versionsprüfung ersetzt keinen Spieltest.
 
-- **Vodka-TkOm-Edition-Setup-und-Updater.exe** ist das Windows-Setup.
-- **Vodka-TkOm.zip** und **Vodka-TkOm.zip.sig** sind für den Updater bestimmt.
-- Die separaten Signaturen verwenden RSA mit SHA-256 über die ASCII-Zeichenfolge aus Release-Tag, senkrechtem Strich und dem SHA-256-Hash der jeweiligen Datei in Großbuchstaben.
-- Die Quellarchive für Vodka und ScriptHook sowie Lizenzhinweise liegen im Update-Paket. Die automatisch von GitHub erzeugten Repository-Archive enthalten nur die Dateien dieses Release-Repositorys.
-
-
-
-
-
-
+Die Setup-EXE enthält die Quellarchive und Lizenzhinweise. Spieldateien und persönliche Spielstände sind separat. Vor einem Wechsel auf eine ältere Version empfiehlt sich eine Sicherung der Spielstände.
