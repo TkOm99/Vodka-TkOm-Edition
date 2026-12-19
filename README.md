@@ -12,9 +12,9 @@ Die TkOm Edition basiert auf [Vodka](https://github.com/skuza-oss/vodka) und ent
 
 ## Updates
 
-Für die neue Oberfläche einmal [Setup und Updater](https://github.com/TkOm99/Vodka-TkOm-Edition/releases/latest/download/Vodka-TkOm-Edition-Setup-und-Updater.exe) ab v0.7.7.6 herunterladen. F10 zeigt die installierten Versionen von TkOm und Vodka.
+Für die neue Oberfläche einmal [Setup und Updater](https://github.com/TkOm99/Vodka-TkOm-Edition/releases/latest/download/Vodka-TkOm-Edition-Setup-und-Updater.exe) ab v0.7.7.7 herunterladen. F10 zeigt die installierten Versionen von TkOm und Vodka.
 
-Beende das Spiel, öffne das Setup und wähle eine Seite. Jede Liste zeigt bis zu fünf stabile Versionen. **Updates prüfen** aktualisiert die jeweilige Liste. Erst **Update installieren** ändert die Installation.
+Beende das Spiel, öffne das Setup und wähle eine Seite. Jede Liste zeigt die letzten zwei stabilen Versionen. **Updates prüfen** aktualisiert die jeweilige Liste. Erst **Update installieren** ändert die Installation.
 
 - **Links · TkOm Edition** installiert die gewählte signierte [TkOm-Version](https://github.com/TkOm99/Vodka-TkOm-Edition/releases).
 - **Rechts · Original-Vodka** prüft die [Vodka-Versionen](https://github.com/skuza-oss/vodka/releases) und wählt aus den bekannten TkOm-Paketen automatisch die neueste Ausgabe mit genau dieser Basis. Ist noch kein passendes Paket verfügbar, bleibt die Installation unverändert. Wenn ein neues Paket erschienen ist, links die TkOm-Liste aktualisieren.
@@ -27,6 +27,7 @@ Ein Wechsel auf eine ältere Version erfordert eine Bestätigung. Dabei bleiben 
 - **Vodka-TkOm.zip** und **Vodka-TkOm.zip.sig** sind für den Updater bestimmt.
 - Die separaten Signaturen verwenden RSA mit SHA-256 über die ASCII-Zeichenfolge aus Release-Tag, senkrechtem Strich und dem SHA-256-Hash der jeweiligen Datei in Großbuchstaben.
 - Die Quellarchive für Vodka und ScriptHook sowie Lizenzhinweise liegen im Update-Paket. Die automatisch von GitHub erzeugten Repository-Archive enthalten nur die Dateien dieses Release-Repositorys.
+
 
 
 
