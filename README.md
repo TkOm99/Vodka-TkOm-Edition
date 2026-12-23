@@ -20,7 +20,7 @@ Der Koop funktioniert auch über zwei Internetanschlüsse. Auf beiden PCs brauch
 4. Sobald der Vodka-Launcher auf beiden PCs geöffnet ist, klickt ihr auf **Spielen**. Der Host lädt **Jason**, der Gast wählt **Lucia**. Für den ersten Versuch solltet ihr zu Fuß in derselben Gegend sein.
 5. Öffnet beide erst im laufenden Spiel das TkOm-Menü mit **RB + X** am Controller oder **F4** auf der Tastatur. Schaltet dort **Koop (Beta)** ein. Wer zuerst einschaltet, wartet auf den anderen PC.
 
-Die Beta synchronisiert Position und Blickrichtung. Missionen, Verkehr und Storyfortschritt laufen auf beiden PCs separat.
+Die Beta synchronisiert Position und Blickrichtung von Jason und Lucia. Seit Setup v0.9.0.21 übernimmt der Gast außerdem die Uhrzeit und die unterstützten Wettertypen vom Host. NPCs, Fahrzeuge, Missionen und Storyfortschritt laufen auf beiden PCs separat.
 
 ## Version wählen
 
