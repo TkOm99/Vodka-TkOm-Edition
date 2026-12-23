@@ -10,6 +10,18 @@
 
 Die neue Desktop-Verknüpfung prüft automatisch die stabilen [Original-Releases von Vodka](https://github.com/skuza-oss/vodka/releases). Auch bei einer vorhandenen älteren Installation ist für die Automatik einmal die neue EXE nötig. Der Start über eine alte CMD umgeht diese Prüfung.
 
+## Koop (Beta) über Tailscale
+
+Der Koop funktioniert auch über zwei Internetanschlüsse. Auf beiden PCs braucht ihr die Vodka TkOm Edition und eine aktive Verbindung zum selben Tailscale-Netz. Tailscale bleibt während des Spiels im Hintergrund verbunden. [Tailscale für Windows](https://tailscale.com/download/windows) · [Mitspieler einladen](https://tailscale.com/docs/features/sharing/how-to/invite-any-user)
+
+1. Beendet das Spiel auf beiden PCs. Öffnet im **TkOm-Updater** den Knopf **Koop (Beta)**. Falls Tailscale noch fehlt, könnt ihr es dort über **Tailscale installieren** einrichten.
+2. Klickt jeweils auf **IP kopieren** und tauscht eure Tailscale-IPs aus. Bei **IP des anderen PCs** tragt ihr jeweils die Adresse eures Mitspielers ein.
+3. Der Host klickt **Host mit Jason**. Sobald dort **Warte auf den Gast** steht, klickt der Mitspieler **Gast mit Lucia**. Der Gast lädt den Host-Spielstand automatisch in eine separate Koop-Kopie. Sein regulärer Spielstand bleibt erhalten.
+4. Sobald der Vodka-Launcher auf beiden PCs geöffnet ist, klickt ihr auf **Spielen**. Der Host lädt **Jason**, der Gast wählt **Lucia**. Für den ersten Versuch solltet ihr zu Fuß in derselben Gegend sein.
+5. Öffnet beide erst im laufenden Spiel das TkOm-Menü mit **RB + X** am Controller oder **F4** auf der Tastatur. Schaltet dort **Koop (Beta)** ein. Wer zuerst einschaltet, wartet auf den anderen PC.
+
+Die Beta synchronisiert Position und Blickrichtung. Missionen, Verkehr und Storyfortschritt laufen auf beiden PCs separat.
+
 ## Version wählen
 
 **Links** stehen die drei letzten Setup-EXEs von TkOm99. „Setup öffnen“ lädt das ausgewählte Setup, prüft seine Signatur und öffnet es. Frühere Setups haben ihren damaligen Funktionsumfang.
