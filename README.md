@@ -8,7 +8,18 @@
 2. **Installieren** oder **Neu installieren** wählen. Den Ordner mit der unterstützten Spieldatei auswählen.
 3. Über **Vodka TkOm Edition** auf dem Desktop starten. Die Auflösung wählst du bei jedem Start.
 
-Die neue Desktop-Verknüpfung prüft automatisch die stabilen [Original-Releases von Vodka](https://github.com/skuza-oss/vodka/releases). Auch bei einer vorhandenen älteren Installation ist für die Automatik einmal die neue EXE nötig. Der Start über eine alte CMD umgeht diese Prüfung.
+Die neue Desktop-Verknüpfung prüft automatisch die stabilen [Original-Releases von Vodka](https://git.gtahub.st/skuza/vodka/releases). Auch bei einer vorhandenen älteren Installation ist für die Automatik einmal die neue EXE nötig. Der Start über eine alte CMD umgeht diese Prüfung.
+
+## Menüs im Spiel öffnen
+
+Sobald dein Spielstand geladen ist, kannst du die beiden Menüs mit diesen Standardtasten öffnen und wieder schließen.
+
+| Menü | Tastatur | Xbox-Controller |
+| --- | --- | --- |
+| TkOm-Modmenü mit Koop und Mods | **F4** | **RB + X** gleichzeitig |
+| Vodka-Einstellungen für Grafik und Steuerung | **F10** | **View + Menu** gleichzeitig (Back + Start) |
+
+Für Koop ab Setup **v0.9.0.26** auf beiden PCs **Vodka v0.9.2 mit TkOm v0.9.2.26** auswählen. Öffnet anschließend auf beiden PCs das neue Setup und folgt den Schritten unten.
 
 ## Koop (Beta) über Tailscale
 
@@ -30,7 +41,7 @@ Die Beta synchronisiert Position und Blickrichtung von Jason und Lucia. Seit Set
 
 ## So funktioniert das Update
 
-Die Basisversionen 0.7.7, 0.8.0 und 0.8.1 sind mit angepasstem Menü vorbereitet. Für spätere Releases holt der Updater den Quellcode des Original-Tags von skuza-oss/vodka, wendet den TkOm-Patch an und kompiliert lokal. Der lila Balken zeigt die Arbeitsschritte und die verstrichene Zeit. Nach erfolgreicher Installation erscheint „Fertig“. Das Kompilieren kann mehrere Minuten dauern und benötigt mehrere GB freien Speicher. Fehlen Git, Rust oder die Visual Studio C++ Build Tools, bietet das Setup die Einrichtung über WinGet an. Dafür können Administratorrechte nötig sein.
+Die Basisversionen 0.8.0, 0.8.1, 0.9.0, 0.9.1 und 0.9.2 sind mit angepasstem Menü vorbereitet. Für spätere Releases holt der Updater den Quellcode des Original-Tags vom offiziellen Vodka-Mirror, wendet den TkOm-Patch an und kompiliert lokal. Der lila Balken zeigt die Arbeitsschritte und die verstrichene Zeit. Nach erfolgreicher Installation erscheint „Fertig“. Das Kompilieren kann mehrere Minuten dauern und benötigt mehrere GB freien Speicher. Fehlen Git, Rust oder die Visual Studio C++ Build Tools, bietet das Setup die Einrichtung über WinGet an. Dafür können Administratorrechte nötig sein.
 
 Bei einem Patch-Konflikt oder Buildfehler bleibt die bisherige Installation erhalten. Der Fehler steht im Benutzerordner unter %LOCALAPPDATA%\Vodka TkOm Edition\update.log. Änderungen an Vodkas Schnittstellen können eine neue Setup-EXE erforderlich machen. Die Versionsprüfung ersetzt keinen Spieltest.
 
