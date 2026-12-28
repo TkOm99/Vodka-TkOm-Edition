@@ -1,4 +1,4 @@
-# Vodka TkOm Edition
+# Vodka Continued TkOm Edition
 
 [Setup und Updater für Windows herunterladen](https://github.com/TkOm99/Vodka-TkOm-Edition/releases/latest/download/Vodka-TkOm-Edition-Setup-und-Updater.exe)
 
@@ -8,7 +8,7 @@
 2. **Installieren** oder **Neu installieren** wählen. Den Ordner mit der unterstützten Spieldatei auswählen.
 3. Über **Vodka TkOm Edition** auf dem Desktop starten. Die Auflösung wählst du bei jedem Start.
 
-Die neue Desktop-Verknüpfung prüft automatisch die stabilen [Original-Releases von Vodka](https://git.gtahub.st/skuza/vodka/releases). Auch bei einer vorhandenen älteren Installation ist für die Automatik einmal die neue EXE nötig. Der Start über eine alte CMD umgeht diese Prüfung.
+Öffne im bisherigen Updater links **Updates prüfen → v0.9.0.27 → Setup öffnen**. Klicke im neuen Setup oben auf **Aktualisieren auf v1.1.3.27**. Bei einer frischen Installation ist Continued voreingestellt.
 
 ## Menüs im Spiel öffnen
 
@@ -16,32 +16,22 @@ Sobald dein Spielstand geladen ist, kannst du die beiden Menüs mit diesen Stand
 
 | Menü | Tastatur | Xbox-Controller |
 | --- | --- | --- |
-| TkOm-Modmenü mit Koop und Mods | **F4** | **RB + X** gleichzeitig |
+| TkOm-Modmenü | **F4** | **RB + X** gleichzeitig |
 | Vodka-Einstellungen für Grafik und Steuerung | **F10** | **View + Menu** gleichzeitig (Back + Start) |
 
-Für Koop ab Setup **v0.9.0.26** auf beiden PCs **Vodka v0.9.2 mit TkOm v0.9.2.26** auswählen. Öffnet anschließend auf beiden PCs das neue Setup und folgt den Schritten unten.
+## VI:MP herunterladen
 
-## Koop (Beta) über Tailscale
-
-Der Koop funktioniert auch über zwei Internetanschlüsse. Auf beiden PCs braucht ihr die Vodka TkOm Edition und eine aktive Verbindung zum selben Tailscale-Netz. Tailscale bleibt während des Spiels im Hintergrund verbunden. [Tailscale für Windows](https://tailscale.com/download/windows) · [Mitspieler einladen](https://tailscale.com/docs/features/sharing/how-to/invite-any-user)
-
-1. Beendet das Spiel auf beiden PCs. Öffnet im **TkOm-Updater** den Knopf **Koop (Beta)**. Falls Tailscale noch fehlt, könnt ihr es dort über **Tailscale installieren** einrichten.
-2. Klickt jeweils auf **IP kopieren** und tauscht eure Tailscale-IPs aus. Bei **IP des anderen PCs** tragt ihr jeweils die Adresse eures Mitspielers ein.
-3. Der Host klickt **Host mit Jason**. Sobald dort **Warte auf den Gast** steht, klickt der Mitspieler **Gast mit Lucia**. Der Gast lädt den Host-Spielstand automatisch in eine separate Koop-Kopie. Sein regulärer Spielstand bleibt erhalten.
-4. Sobald der Vodka-Launcher auf beiden PCs geöffnet ist, klickt ihr auf **Spielen**. Der Host lädt **Jason**, der Gast wählt **Lucia**. Für den ersten Versuch solltet ihr zu Fuß in derselben Gegend sein.
-5. Öffnet beide erst im laufenden Spiel das TkOm-Menü mit **RB + X** am Controller oder **F4** auf der Tastatur. Schaltet dort **Koop (Beta)** ein. Wer zuerst einschaltet, wartet auf den anderen PC.
-
-Die Beta synchronisiert Position und Blickrichtung von Jason und Lucia. Seit Setup v0.9.0.21 übernimmt der Gast außerdem die Uhrzeit und die unterstützten Wettertypen vom Host. NPCs, Fahrzeuge, Missionen und Storyfortschritt laufen auf beiden PCs separat.
+Klicke im Setup auf **VI:MP herunterladen** und wähle den Speicherort. Das Setup lädt die aktuelle stabile Windows-x64-EXE aus den [offiziellen VI:MP-Releases](https://github.com/VI-MP/VI-MP/releases/latest) und vergleicht ihre SHA-256-Prüfsumme mit GitHub. Du startest die heruntergeladene Datei selbst. Die bisherige Koop-Beta ist aus dem Setup entfernt. Ob die jeweilige Continued-Version mit VI:MP zusammenarbeitet, hängt von der Unterstützung durch den VI:MP-Client ab.
 
 ## Version wählen
 
 **Links** stehen die drei letzten Setup-EXEs von TkOm99. „Setup öffnen“ lädt das ausgewählte Setup, prüft seine Signatur und öffnet es. Frühere Setups haben ihren damaligen Funktionsumfang.
 
-**Rechts** stehen die drei letzten stabilen Vodka-Versionen. „Update installieren“ installiert die gewählte Version mit TkOm-Menü. Eine ältere Auswahl bleibt fest. Wähle die neueste Ausgabe und „Automatik aktivieren“, um wieder automatisch zu aktualisieren. Beide Listen lassen sich separat prüfen. F10 zeigt die installierte Vodka-Basis und die TkOm-Revision.
+**Rechts** stehen die zwei neuesten stabilen Versionen von Vodka Continued und dauerhaft **v0.9.2 · Original**. Wähle die gewünschte Version und klicke auf **Update installieren**. Eine ältere Auswahl bleibt fest, bis du wieder die neueste Version auswählst. Vor dem Versionswechsel empfiehlt sich eine Kopie der Spielstände.
 
 ## So funktioniert das Update
 
-Die Basisversionen 0.8.0, 0.8.1, 0.9.0, 0.9.1 und 0.9.2 sind mit angepasstem Menü vorbereitet. Für spätere Releases holt der Updater den Quellcode des Original-Tags vom offiziellen Vodka-Mirror, wendet den TkOm-Patch an und kompiliert lokal. Der lila Balken zeigt die Arbeitsschritte und die verstrichene Zeit. Nach erfolgreicher Installation erscheint „Fertig“. Das Kompilieren kann mehrere Minuten dauern und benötigt mehrere GB freien Speicher. Fehlen Git, Rust oder die Visual Studio C++ Build Tools, bietet das Setup die Einrichtung über WinGet an. Dafür können Administratorrechte nötig sein.
+Setup v0.9.0.27 enthält Vodka Continued v1.1.3 und das Original v0.9.2 mit TkOm-Menü. Für diese beiden Versionen sind keine lokalen Build-Werkzeuge nötig. Der Launcher basiert auf dem lila TkOm-Launcher. Für weitere Continued-Versionen lädt der Updater den offiziellen Quellcode, integriert das Menü per TkOm-Patch und baut die EXE lokal. Dafür benötigt er Git, Rust und Visual Studio C++ Build Tools. Der Build kann mehrere Minuten dauern und mehrere GB Speicherplatz beanspruchen.
 
 Bei einem Patch-Konflikt oder Buildfehler bleibt die bisherige Installation erhalten. Der Fehler steht im Benutzerordner unter %LOCALAPPDATA%\Vodka TkOm Edition\update.log. Änderungen an Vodkas Schnittstellen können eine neue Setup-EXE erforderlich machen. Die Versionsprüfung ersetzt keinen Spieltest.
 
